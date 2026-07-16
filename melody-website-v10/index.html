@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Melody, Visual Artist</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="site-header">
+  <div class="header-logo">
+    <img src="logo-swan.png" alt="Melody" class="logo-swan">
+  </div>
+  <div class="header-center">
+    <a href="index.html"><span class="brand">Melody</span></a>
+    <span class="brand-sub">Visual Artist</span>
+    <nav class="primary-nav">
+      <a href="biography.html">Biography</a>
+      <div class="nav-item">
+        <span>Series</span>
+        <div class="dropdown">
+          <a href="series-impermanence.html">Impermanence</a>
+          <a href="series-nocturne.html">Nocturne</a>
+          <a href="series-inner-garden.html">Inner Garden</a>
+        </div>
+      </div>
+      <a href="available-works.html">Available Works</a>
+      <a href="prints.html">Prints</a>
+      <a href="creative-services.html">Creative Services</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+  </div>
+  <div class="header-spacer"></div>
+</header>
+<main class="work-stream">
+  <article class="work-card">
+    <a class="img-link" href="detail-multiverse.html"><img src="multiverse.jpg" alt="Multiverse" loading="lazy"></a>
+    <div class="work-caption"><span class="title">Multiverse</span><span class="meta">Oil on canvas &nbsp;·&nbsp; 70 × 70 cm &nbsp;·&nbsp; 2023</span></div>
+  </article>
+  <article class="work-card">
+    <a class="img-link" href="detail-inner-garden-3.html"><img src="inner-garden-3.jpg" alt="Inner Garden III" loading="lazy"></a>
+    <div class="work-caption"><span class="title">Inner Garden III</span><span class="meta">Digital painting &nbsp;·&nbsp; 2025</span></div>
+  </article>
+  <article class="work-card">
+    <a class="img-link" href="detail-blue-infinity.html"><img src="blue-infinity.jpg" alt="Blue Infinity" loading="lazy"></a>
+    <div class="work-caption"><span class="title">Blue Infinity</span><span class="meta">Oil on canvas &nbsp;·&nbsp; 100 × 110 cm &nbsp;·&nbsp; 2024</span></div>
+  </article>
+  <article class="work-card">
+    <a class="img-link" href="detail-on-stage.html"><img src="on-stage.jpg" alt="On Stage" loading="lazy"></a>
+    <div class="work-caption"><span class="title">On Stage</span><span class="meta">Digital painting &nbsp;·&nbsp; 2026</span></div>
+  </article>
+  <article class="work-card">
+    <a class="img-link" href="detail-inner-garden-2.html"><img src="inner-garden-2.jpg" alt="Inner Garden II" loading="lazy"></a>
+    <div class="work-caption"><span class="title">Inner Garden II</span><span class="meta">Digital painting &nbsp;·&nbsp; 2025</span></div>
+  </article>
+  <article class="work-card">
+    <a class="img-link" href="detail-time-traveler.html"><img src="time-traveler.jpg" alt="Time Traveler" loading="lazy"></a>
+    <div class="work-caption"><span class="title">Time Traveler</span><span class="meta">Oil on canvas &nbsp;·&nbsp; 100 × 100 cm &nbsp;·&nbsp; 2023</span></div>
+  </article>
+  <article class="work-card">
+    <a class="img-link" href="detail-night-watcher.html"><img src="night-watcher.jpg" alt="Night Watcher" loading="lazy"></a>
+    <div class="work-caption"><span class="title">Night Watcher</span><span class="meta">Oil on canvas &nbsp;·&nbsp; 80 × 100 cm &nbsp;·&nbsp; 2023</span></div>
+  </article>
+  <article class="work-card">
+    <a class="img-link" href="detail-maladaptive-daydream.html"><img src="maladaptive-daydream.jpg" alt="Maladaptive Daydream" loading="lazy"></a>
+    <div class="work-caption"><span class="title">Maladaptive Daydream</span><span class="meta">Digital photo manipulation &nbsp;·&nbsp; 2025</span></div>
+  </article>
+</main>
+<footer class="site-footer">© Melody, 2026 &nbsp;·&nbsp; <span class="gold">Visual Artist</span></footer>
+<script>
+const observer = new IntersectionObserver((entries) => {
+  entries.forEach(e => { if(e.isIntersecting){ e.target.classList.add('visible'); observer.unobserve(e.target); }});
+}, {threshold:0.08, rootMargin:'0px 0px -30px 0px'});
+document.querySelectorAll('.work-stream .work-card').forEach((c,i) => {
+  c.style.transitionDelay = i*0.06+'s';
+  observer.observe(c);
+});
+// Dropdown click fallback for touch
+document.querySelectorAll('.nav-item > span').forEach(span => {
+  span.addEventListener('click', () => {
+    span.parentElement.classList.toggle('open');
+  });
+});
+document.addEventListener('click', e => {
+  if(!e.target.closest('.nav-item')) document.querySelectorAll('.nav-item').forEach(n=>n.classList.remove('open'));
+});
+</script>
+<script>
+// Touch fallback only, desktop uses CSS :hover
+document.querySelectorAll('.nav-item > span').forEach(span => {
+  span.addEventListener('click', e => {
+    if (window.matchMedia('(hover: none)').matches) {
+      e.stopPropagation();
+      const item = span.parentElement;
+      document.querySelectorAll('.nav-item').forEach(n => { if(n!==item) n.classList.remove('open'); });
+      item.classList.toggle('open');
+    }
+  });
+});
+document.addEventListener('click', () => {
+  document.querySelectorAll('.nav-item').forEach(n => n.classList.remove('open'));
+});
+</script>
+</body>
+</html>

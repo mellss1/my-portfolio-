@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Inner Garden III, Melody</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="site-header">
+  <div class="header-logo">
+    <img src="logo-swan.png" alt="Melody" class="logo-swan">
+  </div>
+  <div class="header-center">
+    <a href="index.html"><span class="brand">Melody</span></a>
+    <span class="brand-sub">Visual Artist</span>
+    <nav class="primary-nav">
+      <a href="biography.html">Biography</a>
+      <div class="nav-item">
+        <span>Series</span>
+        <div class="dropdown">
+          <a href="series-impermanence.html">Impermanence</a>
+          <a href="series-nocturne.html">Nocturne</a>
+          <a href="series-inner-garden.html">Inner Garden</a>
+        </div>
+      </div>
+      <a href="available-works.html">Available Works</a>
+      <a href="prints.html">Prints</a>
+      <a href="creative-services.html">Creative Services</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+  </div>
+  <div class="header-spacer"></div>
+</header>
+<div class="artwork-detail">
+  <div class="title-row">
+    <h1>Inner Garden III</h1>
+    <div class="meta">Digital painting · 2025 <span class="sep">·</span> Inner Garden</div>
+  </div>
+  <figure><img src="inner-garden-3.jpg" alt="Inner Garden III"></figure>
+  <div class="art-text-block">
+    <span class="essay-label">Inquire About This Work</span>
+    <p>For pricing, availability, or to arrange a viewing, please get in touch directly.</p>
+    <a class="inquire-link" href="contact.html">Send an Inquiry</a>
+  </div>
+</div>
+<footer class="site-footer">© Melody, 2026 &nbsp;·&nbsp; <span class="gold">Visual Artist</span></footer>
+<script>
+// Touch fallback only, desktop uses CSS :hover
+document.querySelectorAll('.nav-item > span').forEach(span => {
+  span.addEventListener('click', e => {
+    if (window.matchMedia('(hover: none)').matches) {
+      e.stopPropagation();
+      const item = span.parentElement;
+      document.querySelectorAll('.nav-item').forEach(n => { if(n!==item) n.classList.remove('open'); });
+      item.classList.toggle('open');
+    }
+  });
+});
+document.addEventListener('click', () => {
+  document.querySelectorAll('.nav-item').forEach(n => n.classList.remove('open'));
+});
+</script>
+</body>
+</html>

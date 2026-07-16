@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Biography, Melody</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="site-header">
+  <div class="header-logo">
+    <img src="logo-swan.png" alt="Melody" class="logo-swan">
+  </div>
+  <div class="header-center">
+    <a href="index.html"><span class="brand">Melody</span></a>
+    <span class="brand-sub">Visual Artist</span>
+    <nav class="primary-nav">
+      <a href="biography.html" class="active">Biography</a>
+      <div class="nav-item">
+        <span>Series</span>
+        <div class="dropdown">
+          <a href="series-impermanence.html">Impermanence</a>
+          <a href="series-nocturne.html">Nocturne</a>
+          <a href="series-inner-garden.html">Inner Garden</a>
+        </div>
+      </div>
+      <a href="available-works.html">Available Works</a>
+      <a href="prints.html">Prints</a>
+      <a href="creative-services.html">Creative Services</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+  </div>
+  <div class="header-spacer"></div>
+</header>
+<section class="bio-hero">
+  <div class="bio-hero-bg"></div>
+  <div class="bio-hero-content">
+    <span>Oil painting &nbsp;·&nbsp; Digital illustration &nbsp;·&nbsp; Photography</span>
+  </div>
+</section>
+<section class="page-hero" style="padding-top:32px;">
+  <span class="eyebrow">Biography</span>
+  <div class="rule"></div>
+</section>
+<div class="bio-layout">
+  <div class="bio-portrait">
+    <img src="self-portrait.jpg" alt="Self-Portrait, 2024" class="portrait-main">
+  </div>
+  <div class="bio-content">
+    <p>Melody is a visual artist whose work spans oil painting, digital illustration, and photography. She is drawn to the liminal, the threshold states between dissolution, shadow, and return, and her practice is shaped by Jungian ideas of individuation as an ongoing inner process. Her work moves across three series: Impermanence, which traces the instability of memory; Nocturne, which turns toward darkness as a space of recognition; and Inner Garden, which opens onto quieter ground, the self after transformation.</p>
+    <p>She holds a B.F.A. in Painting.</p>
+    <div class="bio-quote">"Painting, for me, begins where certainty ends, in the space between one self and the next."</div>
+    <div class="exhibitions">
+      <span class="essay-label-left">Select Exhibitions &amp; Recognition</span>
+      <div class="exh-row"><div class="exh-date"></div><div class="exh-desc">Participated in various group exhibitions.</div></div>
+      <div class="exh-row"><div class="exh-date"></div><div class="exh-desc">Illustration internship, publishing house, Germany.</div></div>
+      <div class="exh-row"><div class="exh-date"></div><div class="exh-desc">Art advisory and sales, international art gallery.</div></div>
+      <div class="exh-row"><div class="exh-date"></div><div class="exh-desc">Art narrator and content creator.</div></div>
+    </div>
+  </div>
+</div>
+<footer class="site-footer">© Melody, 2026 &nbsp;·&nbsp; <span class="gold">Visual Artist</span></footer>
+<script>
+// Touch fallback only, desktop uses CSS :hover
+document.querySelectorAll('.nav-item > span').forEach(span => {
+  span.addEventListener('click', e => {
+    if (window.matchMedia('(hover: none)').matches) {
+      e.stopPropagation();
+      const item = span.parentElement;
+      document.querySelectorAll('.nav-item').forEach(n => { if(n!==item) n.classList.remove('open'); });
+      item.classList.toggle('open');
+    }
+  });
+});
+document.addEventListener('click', () => {
+  document.querySelectorAll('.nav-item').forEach(n => n.classList.remove('open'));
+});
+</script>
+</body>
+</html>

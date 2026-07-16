@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Available Works, Melody</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="site-header">
+  <div class="header-logo">
+    <img src="logo-swan.png" alt="Melody" class="logo-swan">
+  </div>
+  <div class="header-center">
+    <a href="index.html"><span class="brand">Melody</span></a>
+    <span class="brand-sub">Visual Artist</span>
+    <nav class="primary-nav">
+      <a href="biography.html">Biography</a>
+      <div class="nav-item">
+        <span>Series</span>
+        <div class="dropdown">
+          <a href="series-impermanence.html">Impermanence</a>
+          <a href="series-nocturne.html">Nocturne</a>
+          <a href="series-inner-garden.html">Inner Garden</a>
+        </div>
+      </div>
+      <a href="available-works.html" class="active">Available Works</a>
+      <a href="prints.html">Prints</a>
+      <a href="creative-services.html">Creative Services</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+  </div>
+  <div class="header-spacer"></div>
+</header>
+<section class="page-hero">
+  <span class="eyebrow">Original Works &nbsp;·&nbsp; For Collectors</span>
+  <h1>Available Works</h1>
+  <div class="rule"></div>
+</section>
+<div class="grid-2">
+  <article class="work-card">
+    <a class="img-link" href="detail-blue-infinity.html"><img src="blue-infinity.jpg" alt="Blue Infinity" loading="lazy"></a>
+    <div class="work-caption">
+      <span class="title">Blue Infinity</span>
+      <span class="meta">Oil on canvas &nbsp;·&nbsp; 100 × 110 cm &nbsp;·&nbsp; 2024</span>
+      <span class="status-badge available">Available</span>
+    </div>
+  </article>
+  <article class="work-card">
+    <a class="img-link" href="detail-multiverse.html"><img src="multiverse.jpg" alt="Multiverse" loading="lazy"></a>
+    <div class="work-caption">
+      <span class="title">Multiverse</span>
+      <span class="meta">Oil on canvas &nbsp;·&nbsp; 70 × 70 cm &nbsp;·&nbsp; 2023</span>
+      <span class="status-badge available">Available</span>
+    </div>
+  </article>
+  <article class="work-card">
+    <a class="img-link" href="detail-time-traveler.html"><img src="time-traveler.jpg" alt="Time Traveler" loading="lazy"></a>
+    <div class="work-caption">
+      <span class="title">Time Traveler</span>
+      <span class="meta">Oil on canvas &nbsp;·&nbsp; 100 × 100 cm &nbsp;·&nbsp; 2023</span>
+      <span class="status-badge available">Available</span>
+    </div>
+  </article>
+  <article class="work-card">
+    <a class="img-link" href="detail-night-watcher.html"><img src="night-watcher.jpg" alt="Night Watcher" loading="lazy"></a>
+    <div class="work-caption">
+      <span class="title">Night Watcher</span>
+      <span class="meta">Oil on canvas &nbsp;·&nbsp; 80 × 100 cm &nbsp;·&nbsp; 2023</span>
+      <span class="status-badge available">Available</span>
+    </div>
+  </article>
+  <article class="work-card">
+    <a class="img-link" href="detail-construction-demolition.html"><img src="construction-demolition.jpg" alt="Construction &amp; Demolition" loading="lazy"></a>
+    <div class="work-caption">
+      <span class="title">Construction &amp; Demolition</span>
+      <span class="meta">Oil on canvas &nbsp;·&nbsp; 90 × 110 cm &nbsp;·&nbsp; 2023</span>
+      <span class="status-badge available">Available</span>
+    </div>
+  </article>
+</div>
+<div class="page-cta">
+  <span class="cta-label">Interested in a Work?</span>
+  <h2>Let's Find the Right Piece for You</h2>
+  <p>For pricing, availability, or to arrange a viewing, please reach out, we would be delighted to assist you.</p>
+  <a class="cta-btn" href="contact.html">Get in Touch</a>
+</div>
+<footer class="site-footer">© Melody, 2026 &nbsp;·&nbsp; <span class="gold">Visual Artist</span></footer>
+<script>
+// Touch fallback only, desktop uses CSS :hover
+document.querySelectorAll('.nav-item > span').forEach(span => {
+  span.addEventListener('click', e => {
+    if (window.matchMedia('(hover: none)').matches) {
+      e.stopPropagation();
+      const item = span.parentElement;
+      document.querySelectorAll('.nav-item').forEach(n => { if(n!==item) n.classList.remove('open'); });
+      item.classList.toggle('open');
+    }
+  });
+});
+document.addEventListener('click', () => {
+  document.querySelectorAll('.nav-item').forEach(n => n.classList.remove('open'));
+});
+</script>
+</body>
+</html>

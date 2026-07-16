@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Nocturne, Melody</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="site-header">
+  <div class="header-logo">
+    <img src="logo-swan.png" alt="Melody" class="logo-swan">
+  </div>
+  <div class="header-center">
+    <a href="index.html"><span class="brand">Melody</span></a>
+    <span class="brand-sub">Visual Artist</span>
+    <nav class="primary-nav">
+      <a href="biography.html">Biography</a>
+      <div class="nav-item">
+        <span  class='active'>Series</span>
+        <div class="dropdown">
+          <a href="series-impermanence.html">Impermanence</a>
+          <a href="series-nocturne.html">Nocturne</a>
+          <a href="series-inner-garden.html">Inner Garden</a>
+        </div>
+      </div>
+      <a href="available-works.html">Available Works</a>
+      <a href="prints.html">Prints</a>
+      <a href="creative-services.html">Creative Services</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+  </div>
+  <div class="header-spacer"></div>
+</header>
+<section class="series-hero">
+  <div class="series-hero-bg" style="background-image:url('multiverse.jpg');"></div>
+  <div class="series-hero-content">
+    <span class="series-hero-eyebrow">Series · 2023, 2026</span>
+    <h1>Nocturne</h1>
+  </div>
+  <div class="series-hero-scroll">Scroll</div>
+</section>
+<div class="grid-3">
+  <article class="work-card">
+    <a class="img-link" href="detail-construction-demolition.html"><img src="construction-demolition.jpg" alt="Construction & Demolition" loading="lazy"></a>
+    <div class="work-caption"><span class="title">Construction & Demolition</span><span class="meta">Oil on canvas · 90 × 110 cm · 2023</span></div>
+  </article>
+  <article class="work-card">
+    <a class="img-link" href="detail-multiverse.html"><img src="multiverse.jpg" alt="Multiverse" loading="lazy"></a>
+    <div class="work-caption"><span class="title">Multiverse</span><span class="meta">Oil on canvas · 70 × 70 cm · 2023</span></div>
+  </article>
+  <article class="work-card">
+    <a class="img-link" href="detail-maladaptive-daydream.html"><img src="maladaptive-daydream.jpg" alt="Maladaptive Daydream" loading="lazy"></a>
+    <div class="work-caption"><span class="title">Maladaptive Daydream</span><span class="meta">Digital photo manipulation · 2025</span></div>
+  </article>
+  <article class="work-card">
+    <a class="img-link" href="detail-on-stage.html"><img src="on-stage.jpg" alt="On Stage" loading="lazy"></a>
+    <div class="work-caption"><span class="title">On Stage</span><span class="meta">Digital painting · 2026</span></div>
+  </article>
+  <article class="work-card">
+    <a class="img-link" href="detail-time-traveler.html"><img src="time-traveler.jpg" alt="Time Traveler" loading="lazy"></a>
+    <div class="work-caption"><span class="title">Time Traveler</span><span class="meta">Oil on canvas · 100 × 100 cm · 2023</span></div>
+  </article>
+  <article class="work-card">
+    <a class="img-link" href="detail-dynamism.html"><img src="dynamism.jpg" alt="Dynamism" loading="lazy"></a>
+    <div class="work-caption"><span class="title">Dynamism</span><span class="meta">Oil on canvas · 100 × 130 cm · 2024</span></div>
+  </article>
+</div>
+<div class="series-essay">
+  <span class="essay-label">On the Series</span>
+  <p>For the artist, daytime consciousness represents the field of the known and the managed self, while night becomes a symbolic entry into the unconscious. What is suppressed, avoided, or left unresolved within the flow of daily life begins to surface when daylight fades.</p>
+  <p>Night is not the absence of light, but a condition of exposure, where what is ignored during the day becomes unavoidable. Within this body of work, darkness operates as a revealing force rather than concealment. In the absence of visual clarity, perception becomes more inward. Figures, spaces, and fragmented environments emerge through layered oil painting, digital intervention, and photographic references, forming a hybrid visual field where reality and perception continuously overlap.</p>
+  <p>Artificial light interrupts this darkness, appearing as streetlights, urban glow, and digital illumination. These elements do not simply describe an urban atmosphere, but point to a transformed perceptual condition in which the boundary between physical space and digital experience becomes increasingly unstable. The city shifts between external landscape and internal projection.</p>
+  <p>In this context, light functions as a fragile form of awareness. It does not erase shadow, but exists within it, suggesting that clarity and uncertainty are not separate states. What appears in darkness is not resolution, but recognition.</p>
+  <p>At its core, Nocturne reflects on endurance within emotional ambiguity, the ability to remain present within one's own shadow and to hold onto a quiet form of hope without escaping it.</p>
+</div>
+<div class="page-cta">
+  <span class="cta-label">Interested in a Work?</span>
+  <h2>Let's Find the Right Piece for You</h2>
+  <p>For pricing, availability, or to arrange a viewing, please reach out, we would be delighted to assist you.</p>
+  <a class="cta-btn" href="contact.html">Get in Touch</a>
+</div>
+<footer class="site-footer">© Melody, 2026 &nbsp;·&nbsp; <span class="gold">Visual Artist</span></footer>
+<script>
+// Touch fallback only, desktop uses CSS :hover
+document.querySelectorAll('.nav-item > span').forEach(span => {
+  span.addEventListener('click', e => {
+    if (window.matchMedia('(hover: none)').matches) {
+      e.stopPropagation();
+      const item = span.parentElement;
+      document.querySelectorAll('.nav-item').forEach(n => { if(n!==item) n.classList.remove('open'); });
+      item.classList.toggle('open');
+    }
+  });
+});
+document.addEventListener('click', () => {
+  document.querySelectorAll('.nav-item').forEach(n => n.classList.remove('open'));
+});
+</script>
+</body>
+</html>
