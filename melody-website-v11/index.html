@@ -38,12 +38,6 @@
   <img src="gallery-preview.jpg" alt="The virtual gallery: a curving white corridor lined with Melody's paintings">
   <span class="gallery-hero-text"><small>Virtual Exhibition</small><strong>Walk through the gallery</strong><em>Enter in 3D</em></span>
 </a>
-<section class="tiles">
-  <a href="available-works.html"><img src="time-traveler.jpg" alt="" loading="lazy"><span>Originals</span></a>
-  <a href="prints.html"><img src="inner-garden-3.jpg" alt="" loading="lazy"><span>Limited Prints</span></a>
-  <a href="commissions.html"><img src="the-moment.jpg" alt="" loading="lazy"><span>Commissions</span></a>
-  <a href="creative-services.html"><img src="dynamism.jpg" alt="" loading="lazy"><span>Art Lessons</span></a>
-</section>
 <div class="section-head"><span class="eyebrow">Recent</span><h2>Selected Works</h2><div class="rule"></div></div>
 <main class="work-stream">
   <article class="work-card">
@@ -97,15 +91,6 @@
   </div>
   <div class="foot-base">© Melody, 2026 &nbsp;·&nbsp; <span class="gold">Visual Artist</span></div>
 </footer>
-<script>
-const observer = new IntersectionObserver((entries) => {
-  entries.forEach(e => { if(e.isIntersecting){ e.target.classList.add('visible'); observer.unobserve(e.target); }});
-}, {threshold:0.08, rootMargin:'0px 0px -30px 0px'});
-document.querySelectorAll('.work-stream .work-card').forEach((c,i) => {
-  c.style.transitionDelay = i*0.06+'s';
-  observer.observe(c);
-});
-</script>
 <script src="site.js"></script>
 </body>
 </html>

@@ -14,3 +14,10 @@ document.querySelectorAll('.filters button').forEach(b=>b.addEventListener('clic
     el.hidden=f!=='all'&&!el.dataset.tags.split(' ').includes(f);
   });
 }));
+
+if('IntersectionObserver' in window && !matchMedia('(prefers-reduced-motion: reduce)').matches){
+  const io=new IntersectionObserver(es=>{let n=0;es.forEach(e=>{if(!e.isIntersecting && e.boundingClientRect.bottom>0)return;
+    e.target.style.setProperty('--d',(n++*0.12)+'s');e.target.classList.add('in');io.unobserve(e.target)})},{threshold:0.06});
+  document.querySelectorAll('.work-card,.page-hero,.section-head,.group-title,.prints-intro,.prints-info,.page-cta,.bio-portrait,.bio-content>*,.exh-row,.service-text,.lesson-illustration,.steps>div,.contact-form,.faq details,.artwork-detail .title-row,.artwork-detail figure,.art-text-block,.series-essay,.series-hero-content')
+    .forEach(el=>{el.classList.add('rv');io.observe(el)});
+}
