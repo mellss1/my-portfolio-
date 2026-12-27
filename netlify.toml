@@ -1,4 +1,6 @@
-[[redirects]]
+[build]
+  publish = "melody-website-v11"
+  [[redirects]]
   from = "/contact"
   to = "/contact.html"
   status = 200
