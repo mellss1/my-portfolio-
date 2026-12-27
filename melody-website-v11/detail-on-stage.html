@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>On Stage, Melody</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="site-header">
+  <div class="header-logo">
+    <a href="index.html"><img src="logo-swan.png" alt="Melody" class="logo-swan"></a>
+  </div>
+  <div class="header-center">
+    <a href="index.html"><span class="brand">Melody</span></a>
+    <span class="brand-sub">Visual Artist</span>
+    <nav class="primary-nav" id="primary-nav">
+      <a href="virtual-gallery.html" class="nav-3d">3D Gallery</a>
+      <a href="available-works.html" class="active">Originals</a>
+      <div class="nav-item">
+        <span tabindex="0">Series</span>
+        <div class="dropdown">
+          <a href="series-impermanence.html">Impermanence</a>
+          <a href="series-nocturne.html">Nocturne</a>
+          <a href="series-inner-garden.html">Inner Garden</a>
+        </div>
+      </div>
+      <a href="prints.html">Prints</a>
+      <a href="commissions.html">Commissions</a>
+      <a href="creative-services.html">Lessons</a>
+      <a href="biography.html">About</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+  </div>
+  <div class="header-spacer"><button class="menu-btn" type="button" aria-label="Menu" aria-expanded="false" aria-controls="primary-nav"><i></i><i></i><i></i></button></div>
+</header>
+<div class="artwork-detail">
+  <div class="title-row">
+    <h1>On Stage</h1>
+    <div class="meta">Digital painting · 2026 <span class="sep">·</span> Nocturne</div>
+  </div>
+  <figure><img src="on-stage.jpg" alt="On Stage"></figure>
+  <div class="art-text-block">
+    <span class="essay-label">Inquire About This Work</span>
+    <p>For pricing, availability, or to arrange a viewing, please get in touch directly.</p>
+    <a class="inquire-link" href="contact.html">Send an Inquiry</a> <a class="inquire-link alt" href="virtual-gallery.html">View in the 3D Gallery</a>
+  </div>
+</div>
+<footer class="site-footer">
+  <div class="foot-grid">
+    <div class="foot-news">
+      <h3>Studio Letters</h3>
+      <p>New works, print releases and notes from the studio.</p>
+      <form name="newsletter" method="POST" action="thank-you.html" data-netlify="true">
+        <input type="hidden" name="form-name" value="newsletter">
+        <label class="sr" for="nl-email">Email</label>
+        <input type="email" id="nl-email" name="email" placeholder="Your email" required>
+        <button type="submit">Subscribe</button>
+      </form>
+    </div>
+    <div><h4>Collect</h4><a href="available-works.html">Originals</a><a href="prints.html">Prints</a><a href="commissions.html">Commissions</a></div>
+    <div><h4>Explore</h4><a href="virtual-gallery.html">3D Gallery</a><a href="biography.html">About</a><a href="creative-services.html">Lessons</a></div>
+    <div><h4>Help</h4><a href="faq.html">FAQ</a><a href="contact.html">Contact</a></div>
+  </div>
+  <div class="foot-base">© Melody, 2026 &nbsp;·&nbsp; <span class="gold">Visual Artist</span></div>
+</footer>
+<script src="site.js"></script>
+</body>
+</html>

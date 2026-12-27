@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Inner Garden, Melody</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="site-header">
+  <div class="header-logo">
+    <a href="index.html"><img src="logo-swan.png" alt="Melody" class="logo-swan"></a>
+  </div>
+  <div class="header-center">
+    <a href="index.html"><span class="brand">Melody</span></a>
+    <span class="brand-sub">Visual Artist</span>
+    <nav class="primary-nav" id="primary-nav">
+      <a href="virtual-gallery.html" class="nav-3d">3D Gallery</a>
+      <a href="available-works.html">Originals</a>
+      <div class="nav-item">
+        <span class="active" tabindex="0">Series</span>
+        <div class="dropdown">
+          <a href="series-impermanence.html">Impermanence</a>
+          <a href="series-nocturne.html">Nocturne</a>
+          <a href="series-inner-garden.html">Inner Garden</a>
+        </div>
+      </div>
+      <a href="prints.html">Prints</a>
+      <a href="commissions.html">Commissions</a>
+      <a href="creative-services.html">Lessons</a>
+      <a href="biography.html">About</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+  </div>
+  <div class="header-spacer"><button class="menu-btn" type="button" aria-label="Menu" aria-expanded="false" aria-controls="primary-nav"><i></i><i></i><i></i></button></div>
+</header>
+<section class="series-hero">
+  <div class="series-hero-bg" style="background-image:url('the-moment.jpg');"></div>
+  <div class="series-hero-content">
+    <span class="series-hero-eyebrow">Series · 2023, 2025</span>
+    <h1>Inner Garden</h1>
+  </div>
+  <div class="series-hero-scroll">Scroll</div>
+</section>
+<div class="grid-3">
+  <article class="work-card">
+    <a class="img-link" href="detail-the-moment.html"><img src="the-moment.jpg" alt="The Moment" loading="lazy"></a>
+    <div class="work-caption"><span class="title">The Moment</span><span class="meta">Oil on canvas · 60 × 60 cm · 2023</span></div>
+  </article>
+  <article class="work-card">
+    <a class="img-link" href="detail-inner-garden-2.html"><img src="inner-garden-2.jpg" alt="Inner Garden II" loading="lazy"></a>
+    <div class="work-caption"><span class="title">Inner Garden II</span><span class="meta">Digital painting · 2025</span></div>
+  </article>
+  <article class="work-card">
+    <a class="img-link" href="detail-inner-garden-1.html"><img src="inner-garden-1.jpg" alt="Inner Garden I" loading="lazy"></a>
+    <div class="work-caption"><span class="title">Inner Garden I</span><span class="meta">Digital painting · 2024</span></div>
+  </article>
+  <article class="work-card">
+    <a class="img-link" href="detail-inner-garden-3.html"><img src="inner-garden-3.jpg" alt="Inner Garden III" loading="lazy"></a>
+    <div class="work-caption"><span class="title">Inner Garden III</span><span class="meta">Digital painting · 2025</span></div>
+  </article>
+</div>
+<div class="series-essay">
+  <span class="essay-label">On the Series</span>
+  <p>Inner Garden marks a shift away from external tension and perceptual overload toward an inward space of return. After the instability of memory in Impermanence and the psychological terrain of shadow and exposure in Nocturne, this series opens a quieter threshold where the individual steps back from continuous striving and begins to turn toward the self.</p>
+  <p>Here, experience is no longer defined by fragmentation or resistance, but by integration. The work reflects a suspension of external competition and inner conflict, where perception softens and attention moves inward. What emerges is not an escape from reality, but a different mode of presence within it.</p>
+  <p>Rendered through oil painting and digital painting, the visual language becomes more open, atmospheric, and diffused. Pastel tones replace sharp contrasts, and form dissolves into softened, organic structures. Daylight appears not as exposure or intensity, but as a gentle field where perception can rest.</p>
+  <p>Natural forms are no longer literal depictions but psychological landscapes. Forests, gardens, and open environments become internal spaces rather than external locations. Within this terrain, light takes on a subtle, almost transcendent quality, functioning less as direction and more as presence. It suggests understanding through acceptance rather than revelation through intensity.</p>
+  <p>At the core of Inner Garden is a practice of return: a movement toward self-recognition without negotiation. The subject is not asked to become more, achieve more, or resolve more, but to exist in quiet acceptance. In this space, identity is not constructed through effort but revealed through softness.</p>
+  <p>Inner Garden becomes a meditative threshold where external noise fades and the individual encounters a more elemental state of being. It is not an escape, but a grounded encounter with presence itself, where selfhood is held with care rather than judgment.</p>
+</div>
+<div class="page-cta">
+  <span class="cta-label">Interested in a Work?</span>
+  <h2>Let's Find the Right Piece for You</h2>
+  <p>For pricing, availability, or to arrange a viewing, please reach out, we would be delighted to assist you.</p>
+  <a class="cta-btn" href="contact.html">Get in Touch</a>
+</div>
+<footer class="site-footer">
+  <div class="foot-grid">
+    <div class="foot-news">
+      <h3>Studio Letters</h3>
+      <p>New works, print releases and notes from the studio.</p>
+      <form name="newsletter" method="POST" action="thank-you.html" data-netlify="true">
+        <input type="hidden" name="form-name" value="newsletter">
+        <label class="sr" for="nl-email">Email</label>
+        <input type="email" id="nl-email" name="email" placeholder="Your email" required>
+        <button type="submit">Subscribe</button>
+      </form>
+    </div>
+    <div><h4>Collect</h4><a href="available-works.html">Originals</a><a href="prints.html">Prints</a><a href="commissions.html">Commissions</a></div>
+    <div><h4>Explore</h4><a href="virtual-gallery.html">3D Gallery</a><a href="biography.html">About</a><a href="creative-services.html">Lessons</a></div>
+    <div><h4>Help</h4><a href="faq.html">FAQ</a><a href="contact.html">Contact</a></div>
+  </div>
+  <div class="foot-base">© Melody, 2026 &nbsp;·&nbsp; <span class="gold">Visual Artist</span></div>
+</footer>
+<script src="site.js"></script>
+</body>
+</html>
